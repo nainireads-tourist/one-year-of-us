@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Sehr ❤️</title>
+<style>
+:root{--wine:#4a1024;--rose:#a52d50;--rose-light:#d77b91;--ink:#f9e8e8;--muted:#d6aeb8;--glass:rgba(38,8,20,.88);--line:rgba(230,157,174,.35)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:var(--ink);background:radial-gradient(ellipse at 50% 45%,#632039 0%,#2a0b19 48%,#10050b 100%);display:flex;align-items:center;justify-content:center;padding:30px 18px;overflow-x:hidden;position:relative}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 20%,rgba(255,157,91,.17),transparent 24%),radial-gradient(ellipse at 88% 24%,rgba(255,157,91,.14),transparent 23%),radial-gradient(ellipse at 50% 100%,rgba(151,22,63,.2),transparent 45%);z-index:0}
+.ambience{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.rose{position:absolute;opacity:.35;filter:drop-shadow(0 0 12px #a62d50);animation:drift 12s ease-in-out infinite}
+.rose.r1{top:8%;left:7%;font-size:38px;transform:rotate(-22deg)}
+.rose.r2{top:16%;right:8%;font-size:30px;animation-delay:-4s}
+.rose.r3{bottom:8%;left:12%;font-size:34px;animation-delay:-7s}
+.rose.r4{bottom:13%;right:9%;font-size:42px;animation-delay:-2s}
+@keyframes drift{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -13px;rotate:8deg}}
+.candle{position:fixed;bottom:0;width:34px;height:112px;background:linear-gradient(90deg,#8c5960,#f2d4c2 35%,#b98679 75%,#5b303a);border-radius:5px 5px 2px 2px;opacity:.78;z-index:1;box-shadow:0 -8px 35px rgba(255,165,95,.12)}
+.candle:before{content:"";position:absolute;width:3px;height:13px;background:#241016;top:-12px;left:50%;transform:translateX(-50%);border-radius:3px}
+.candle:after{content:"";position:absolute;width:17px;height:27px;left:50%;top:-38px;transform:translateX(-50%);border-radius:55% 45% 55% 45%;background:radial-gradient(ellipse at 50% 70%,#fff7bd 0%,#ffc56a 38%,#f47b36 68%,transparent 72%);filter:drop-shadow(0 0 12px #ffad52);animation:flicker 1.8s ease-in-out infinite alternate}
+.candle.left{left:5%;transform:scale(.82);transform-origin:bottom}.candle.right{right:5%;height:145px}
+@keyframes flicker{from{opacity:.8;transform:translateX(-50%) rotate(-4deg) scale(.92)}to{opacity:1;transform:translateX(-50%) rotate(5deg) scale(1.08)}}
+main{position:relative;z-index:2;width:min(100%,650px);background:linear-gradient(145deg,rgba(65,17,34,.96),rgba(28,8,18,.97));border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,46px);box-shadow:0 24px 90px rgba(0,0,0,.55),0 0 45px rgba(164,47,81,.16);text-align:center;backdrop-filter:blur(10px)}
+main:before{content:"";position:absolute;inset:9px;border:1px solid rgba(230,157,174,.12);border-radius:21px;pointer-events:none}
+.kicker{font:600 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#e7a1b2}
+h1{font-size:clamp(34px,8vw,51px);margin:17px 0;color:#f2c1cc;font-weight:normal;text-shadow:0 3px 22px rgba(214,91,126,.22)}
+p{font-size:17px;line-height:1.75;color:#f0d9df}.heart{font-size:48px;margin:14px;filter:drop-shadow(0 0 15px rgba(230,100,137,.35))}
+button{border:1px solid rgba(255,209,220,.18);background:linear-gradient(135deg,#a62d50,#6f1734);color:#fff5f6;padding:14px 23px;border-radius:30px;font:600 14px Arial,sans-serif;cursor:pointer;margin:8px;box-shadow:0 7px 24px rgba(0,0,0,.28),0 0 20px rgba(173,47,83,.2);transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+button.alt{background:linear-gradient(135deg,#542033,#351321);color:#f7dce3;border-color:rgba(226,157,174,.25)}
+button:focus{outline:2px solid #f0b6c5;outline-offset:3px}
+.panel{background:linear-gradient(135deg,rgba(117,34,61,.45),rgba(38,12,24,.7));border:1px solid rgba(230,157,174,.2);border-radius:19px;padding:21px;margin:22px 0;color:#f6e4e8;box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.hidden{display:none!important}.choices{display:flex;flex-direction:column;align-items:stretch;gap:9px;justify-content:center;margin:17px 0}.choices button{width:100%;min-height:50px;white-space:normal;line-height:1.4}
+.small{font:11px Arial,sans-serif;letter-spacing:1.2px;color:#c08b9b;margin-top:26px}
+.progress{height:5px;background:rgba(232,178,192,.18);border-radius:8px;overflow:hidden;margin:21px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#9c284d,#f1b2c2);transition:width .4s;box-shadow:0 0 12px #e77c9d}
+.note{text-align:left;white-space:pre-line;font-size:15.5px;line-height:1.9}
+@media(max-width:480px){body{padding:18px 12px}.candle.left{left:1%}.candle.right{right:1%}main{padding:25px 20px}.note{font-size:14.5px;line-height:1.85}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ambience" aria-hidden="true">
+  <span class="rose r1">🌹</span><span class="rose r2">🌹</span>
+  <span class="rose r3">🥀</span><span class="rose r4">🌹</span>
+</div>
+<div class="candle left" aria-hidden="true"></div><div class="candle right" aria-hidden="true"></div>
+<main>
+<div class="kicker">A little something for you</div>
+<section id="intro">
+<div class="heart">💌</div><h1>For Sehr</h1>
+<p>One year of us. A few little surprises, a few questions, and a message from my heart.</p>
+<p>Ready, my love?</p><button onclick="start()">Open your gift ❤️</button>
+</section>
+<section id="game" class="hidden">
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div class="kicker" id="step">A little question</div><h1 id="question"></h1>
+<div class="panel" id="hint">Choose the answer that feels right 💗</div>
+<div class="choices" id="choices"></div>
+</section>
+<section id="surprise" class="hidden">
+<div class="heart">🎁</div><h1>A tiny surprise</h1>
+<p id="surpriseText">If I could relive one thing, I'd still choose the moments that brought us closer.</p>
+<button onclick="next()">One more ❤️</button>
+</section>
+<section id="final" class="hidden">
+<div class="heart">❤️</div><div class="kicker">Our first anniversary</div><h1>Still choosing us</h1>
+<div class="panel note">Sehr, one year… aur is ek saal mein humne kya kuch nahi dekha. ❤️ Itni fights, itni narazgiyan, ek doosre ko hurt krna, phir manana, sorry kehna, forgive krna, aur hr baar chahe jitna bhi kuch ho jaye, ek doosre k pas wapas aa jana. hamari story kbhi perfect nahi rahi, but that’s what makes it ours.
+
+Humne sath bohat beautiful moments share kiye, kuch wild aur intimate nights, kuch dark desires, aur kuch aise moments jo shyd sirf hum dono hi samajh skte hain. we craved each other, missed each other, wanted each other in ways words can’t explain. kbhi humne ek doosre ko bohat pyaar diya, aur kbhi isi pyaar mein ek doosre ko takleef bhi di. we’ve had our highs and lows, moments of pure happiness and moments when things got really difficult. lekin itna sab kuch hone k bawajood, we’re still here. still together, still holding on, and still choosing each other. aur honestly, that means more to me than having a perfect love story ever could. i know we’re both imperfect, aur abhi bhi bohat kuch hai jo humein ek doosre k liye behtar krna hai. but i want us to grow together, understand each other better, laugh more, fight less, create beautiful memories, and become each other’s comfort instead of each other’s pain.
+
+I don’t just want another anniversary with u. i want countless more. i want all the ordinary days, the crazy nights, the random laughs, the little arguments, the making up, and everything in between. i want to experience my whole life it’s highs and lows with u mera bacha.
+
+Happy First Anniversary, my love. ❤️ One year of us, with all its madness, passion, love, mistakes and memories. i still crave u, i still desire ua presence, i still want ua P, and after everything, i still choose u. here’s to us and to everything that’s yet to come. ❤️🥂
+
+Hamesha Sehr ka,
+Naini. 🫠🫀</div>
+<p>Thank you for being part of my story. ❤️</p>
+<button type="button" onclick="sendAnswers()">Send your answers to Naini ❤️</button>
+<p id="sendStatus" class="small" style="margin-top:12px">Your choices will be sent privately by email when you tap the button.</p>
+</section>
+<div class="small">Made with love · From Naini, for Sehr</div>
+</main>
+<script>
+const questions=[
+{q:"When you think about our first year, which memory comes to your mind first?",a:["One of our happiest days","A random little moment that meant a lot","A moment when we felt really close"],reply:"I hope we keep collecting little moments that become our favourite memories. ❤️"},
+{q:"What's one moment with me that made you feel truly loved?",a:["When I made you smile","When I was there for you","A moment only we know about"],reply:"I want you to feel loved not just on special days, but in the ordinary moments too. 💗"},
+{q:"Of all the memories we've made, which one would you love to relive?",a:["Our sweetest memory","One of our crazy, fun moments","A quiet moment when it was just us"],reply:"If I could, I'd save all our favourite moments and relive them with you. 🥹"},
+{q:"When we argue, what do you wish I understood about you better?",a:["How my words make you feel","When you need space or reassurance","What you're really trying to tell me"],reply:"I want to listen to understand you, not just to defend myself. You deserve that. ❤️"},
+{q:"What's one thing you think I need to work on or fix?",a:["Being more patient and understanding","Communicating instead of getting upset","Being more thoughtful about your feelings"],reply:"I don't want to dismiss what you feel. I want to know where I can do better and actually work on it. ❤️"},
+{q:"What's something we both need to change to make our relationship healthier?",a:["How we handle disagreements","How we communicate and listen","How we rebuild trust after getting hurt"],reply:"I know love isn't enough on its own. We both have to put in effort, especially when things get difficult. 🤍"},
+{q:"When you're upset with me, what helps you feel safe and understood?",a:["A sincere apology and changed actions","A calm conversation without arguing","A little time, then reassurance"],reply:"I want to learn what you need in those moments instead of assuming I already know. 💞"},
+{q:"Is there anything from our past that still hurts and needs a proper conversation?",a:["Something I said or did","A moment when you felt unheard","Something we never fully talked through"],reply:"You can be honest with me. I want us to understand the hurt, not keep carrying it silently. 🫶"},
+{q:"What's one thing you never want us to lose?",a:["Our closeness and affection","Our honesty and friendship","The excitement and little things that make us us"],reply:"I want us to protect the things that made us fall for each other in the first place. ❤️"},
+{q:"What would make the next year better than the first?",a:["More patience, trust and understanding","More memories, laughter and affection","Both of us choosing to grow together"],reply:"That's what I want too: not a perfect relationship, but a healthier, happier us. Here's to our next chapter. 🥂"}
+]
+let i=0;
+const selectedAnswers=[];
+function show(id){["intro","game","surprise","final"].forEach(x=>document.getElementById(x).classList.toggle("hidden",x!==id))}
+function start(){i=0;show("game");render()}
+function render(){
+  const x=questions[i];
+  document.getElementById("step").textContent="Question "+(i+1)+" of "+questions.length;
+  document.getElementById("question").textContent=x.q;
+  document.getElementById("hint").textContent="Pick one 💗";
+  document.getElementById("bar").style.width=((i+1)/questions.length*100)+"%";
+  const c=document.getElementById("choices");
+  c.replaceChildren();
+  x.a.forEach((answer,n)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className=n===1?"alt":""; b.textContent=answer;
+    b.addEventListener("click",function(){
+      selectedAnswers[i]={question:x.q,answer:answer};
+      document.getElementById("hint").textContent=x.reply;
+      c.replaceChildren();
+      const go=document.createElement("button"); go.type="button";
+      go.textContent=(i===questions.length-1)?"Open your surprise 🎁":"Next question ❤️";
+      go.addEventListener("click",function(){i++; if(i<questions.length){render();}else{show("surprise");}});
+      c.appendChild(go);
+    });
+    c.appendChild(b);
+  });
+}
+function next(){show("final")}
+function sendAnswers(){
+  const form=document.createElement("form");
+  form.method="POST";
+  form.action="https://formsubmit.co/nainixkamo@gmail.com";
+  const fields=[
+    ["_subject","Sehr's anniversary answers ❤️"],
+    ["_template","table"]
+  ];
+  selectedAnswers.forEach((item,index)=>{
+    if(item){
+      fields.push(["Question "+(index+1),item.question]);
+      fields.push(["Answer "+(index+1),item.answer]);
+    }
+  });
+  fields.forEach(([name,value])=>{
+    const input=document.createElement("input");
+    input.type="hidden"; input.name=name; input.value=value;
+    form.appendChild(input);
+  });
+  document.body.appendChild(form);
+  form.submit();
+}
+</script></body></html>
